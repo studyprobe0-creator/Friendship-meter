@@ -281,55 +281,52 @@
 <script>
 const CONFIG = {
   mode: "smart",
-  bestFriends: [ "Rahul", "Priya" ],
-  quiz: [
+  bestFriends: [ "Rahul"]
     {
-      q: "What's my favourite thing to do?",
+      q: "Whats my fav anime ?",
       opts: [
-        { text: "sleep",     correct: false },
-        { text: "eat",     correct: false },
-        { text: "shit", correct: true  },
-        { text: "fart",   correct: false }
+        { text: "Dragon ball z",     correct: true },
+        { text: "naruto",     correct: false },
+        { text: "Doremon", correct: false  },
+        { text: "Attack on titan",   correct: false }
       ]
     },
     {
-      q: "What time do I usually shit?",
+      q: "Whats mine fav thing to do?",
       opts: [
-        { text: "Before 10 PM", correct: false },
-        { text: "10–12 PM",     correct: false },
-        { text: "12–2 AM",      correct: true  },
-        { text: "After 2 AM",   correct: false }
+        { text: "sleep", correct: false },
+        { text: "shit",     correct: false },
+        { text: "prank someone",      correct: true  },
+        { text: "laugh",   correct: false }
       ]
     },
     {
-      q: "Which app do I open first in the morning?",
+      q: "Who if fav F1 driver?",
       opts: [
-        { text: "shit", correct: false },
-        { text: "sleep",  correct: true  },
-        { text: "wake up",   correct: false },
-        { text: "pee",   correct: false }
+        { text: "Lewis Hamilton", correct: false },
+        { text: "Fernando Alonso",  correct: false },
+        { text: "Niki Lauda",   correct: false },
+        { text: "Max Verstappen",   correct: true }
       ]
     },
     {
-      q: "What's my biggest pet peeve?",
+      q: "What's my fav food ?",
       opts: [
-        { text: "Being late",   correct: true },
-        { text: "Loud chewing", correct: false },
-        { text: "Slow Wi-Fi",   correct: false  },
-        { text: "Bad spelling", correct: false }
+        { text: "shit ",   correct: true },
+        { text: "pongal", correct: false },
+        { text: "Mac",   correct: false  },
+        { text: "kfc", correct: false }
       ]
     },
     {
-      q: "If I could teleport anywhere right now, where would I go?",
+      q: "who do i love more?",
       opts: [
-        { text: "your room",       correct: true  },
-        { text: "Beach",           correct: false },
-        { text: "Home",            correct: false },
-        { text: "Epstein island", correct: false }
-      ]
-    }
-  ],
-  friendship: { min: 70, spread: 25 },
+        { text: "Ameya",       correct: true  },
+        { text: "fighter jets",           correct: false },
+        { text: "sweety",            correct: false },
+        { text: "pept", correct: false }
+ 
+  friendship: { min: 0, spread: 25 },
   bestFriendTitle: "You're a true friend 💖",
   bestFriendBody:  "No prank for you — you actually know me.",
   revealTag:   "SESSION ENDED",
